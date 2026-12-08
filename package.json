@@ -4,7 +4,9 @@
   "description": "React loading component",
   "main": "dist/react-loading.js",
   "scripts": {
-    "start": "webpack"
+    "start": "npm run build",
+    "build": "vite build",
+    "dev": "vite"
   },
   "repository": {
     "type": "git",
@@ -25,9 +27,9 @@
     "react": ">= 0.13.0"
   },
   "devDependencies": {
-    "babel-loader": "^5.2.2",
-    "node-libs-browser": "^0.5.2",
-    "raw-loader": "^0.5.1",
-    "webpack": "^1.9.12"
+    "@vitejs/plugin-react": "^6.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^8.4.1"
   }
 }
